@@ -1,0 +1,397 @@
+<html lang="tr">
+<!--
+* PyWebCopy Engine [version 7.1]
+* Copyright 2020; Raja Tomar
+* File mirrored from [https://markammuhendislik.pages.dev/projeler]
+* At UTC datetime: [2026-11-15 12:10:06.567121]
+--><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projeler | Markam M&#252;hendislik</title>
+  <meta name="description" content="Markam M&#252;hendislik'in Markam M&#252;hendislik'in tamamlanan ve devam eden daire ve villa projeleri: 300+ daire, 100+ villa, 75.000 m&#178;.">
+  <meta name="theme-color" content="#0B4F8A">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ========== TAM EKRAN MEN&#220; ========== -->
+  <div class="nav-overlay" aria-hidden="true">
+    <div class="nav-overlay__head">
+      <a class="logo" href="./index.html" aria-label="Markam M&#252;hendislik ana sayfa">
+        <svg viewbox="0 0 48 48" fill="none" aria-hidden="true"><path d="M7 35V12l17 16 17-16v23" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"></path><path d="M5 42c3.2-2.6 6.4-2.6 9.6 0s6.4 2.6 9.6 0 6.4-2.6 9.6 0 6.4 2.6 9.2 0" stroke="#1E90C8" stroke-width="3" stroke-linecap="round"></path></svg>
+        <span class="logo__text"><span class="logo__name">MARKAM</span><span class="logo__sub">M&#252;hendislik</span></span>
+      </a>
+      <button class="menu-btn" type="button" data-menu-close><span class="menu-btn__label">KAPAT</span>
+        <svg width="18" height="18" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+      </button>
+    </div>
+    <nav aria-label="Ana men&#252;">
+      <ul>
+        <li><a href="./index.html"><small>01</small>Ana Sayfa</a></li>
+        <li><a href="./hakkimizda.html"><small>02</small>Hakk&#305;m&#305;zda</a></li>
+        <li><a href="./projeler.html" aria-current="page"><small>03</small>Projeler</a></li>
+        <li><a href="./iletisim.html"><small>04</small>&#304;leti&#351;im</a></li>
+      </ul>
+    </nav>
+    <div class="nav-overlay__foot">
+      <!-- DE&#286;&#304;&#350;T&#304;R: e-posta ve telefon -->
+      <a href="mailto:markammuhendislik@gmail.com">markammuhendislik@gmail.com</a>
+      <a href="tel:+905077624752">+90 507 762 47 52</a>
+    </div>
+  </div>
+
+  <div class="wrap">
+
+    <header class="page-hero">
+      <div class="topbar">
+        <a class="logo" href="./index.html" aria-label="Markam M&#252;hendislik ana sayfa">
+          <svg viewbox="0 0 48 48" fill="none" aria-hidden="true"><path d="M7 35V12l17 16 17-16v23" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"></path><path d="M5 42c3.2-2.6 6.4-2.6 9.6 0s6.4 2.6 9.6 0 6.4-2.6 9.6 0 6.4 2.6 9.2 0" stroke="#1E90C8" stroke-width="3" stroke-linecap="round"></path></svg>
+          <span class="logo__text"><span class="logo__name">MARKAM</span><span class="logo__sub">M&#252;hendislik</span></span>
+        </a>
+        <button class="menu-btn" type="button" data-menu-open aria-expanded="false">
+          <span class="menu-btn__icon" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="menu-btn__label">MENU</span>
+        </button>
+      </div>
+      <img src="assets/img/yesiluzumlu-2.jpg.jpeg" alt="Markam M&#252;hendislik villa projesi gece g&#246;r&#252;n&#252;m&#252;">
+      <div class="page-hero__content">
+        <span class="eyebrow">Projeler</span>
+        <h1>Projelerimizi ke&#351;fedin</h1>
+      </div>
+    </header>
+
+    <main>
+      <section class="card">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Portf&#246;y</span>
+            <h2 class="section-title">T&#252;m Projeler</h2>
+          </div>
+          <p class="lead">Tamamlad&#305;&#287;&#305;m&#305;z ve devam eden daire ve villa projelerimiz.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Projeleri filtrele">
+          <button class="filter is-active" type="button" data-filter="all">T&#252;m&#252;</button>
+          <button class="filter" type="button" data-filter="devam">Devam Eden</button>
+          <button class="filter" type="button" data-filter="tamam">Tamamlanan</button>
+        </div>
+
+        <!-- DE&#286;&#304;&#350;T&#304;R: proje kartlar&#305;. Yeni proje i&#231;in bir <article> blo&#287;unu kopyalay&#305;n.
+             data-status="devam" (Devam Ediyor) veya "tamam" (Tamamland&#305;) -->
+        <div class="grid-projects">
+          <article class="pcard reveal" data-status="tamam">
+            <div class="pcard__media">
+              <img src="assets/img/serenity-0.jpg.jpeg" alt="Serenity Villas" loading="lazy">
+              <span class="badge badge--done">Tamamland&#305;</span>
+            </div>
+            <div class="pcard__body">
+              <div>
+                <h3>Serenity Villas</h3>
+                <p class="pcard__detail">27 havuzlu m&#252;stakil tripleks villa &#183; 320 m&#178; kullan&#305;m alan&#305; &#183; 350 m&#178; bah&#231;e &#183; ~10.000 m&#178; in&#351;aat &#183; 2020&#8211;2021</p>
+              </div>
+              <span class="pcard__type">Villa</span>
+            </div>
+          </article>
+          <article class="pcard reveal reveal-d1" data-status="tamam">
+            <div class="pcard__media">
+              <img src="assets/img/ortaca44-1.jpg.jpeg" alt="44 Daire Projesi" loading="lazy">
+              <span class="badge badge--done">Tamamland&#305;</span>
+            </div>
+            <div class="pcard__body">
+              <div>
+                <h3>44 Daire Projesi</h3>
+                <p class="pcard__detail">44 daire &#183; 4 d&#252;kk&#226;n &#183; 5 kat &#183; 2 asans&#246;r &#183; 5.000 m&#178; in&#351;aat</p>
+              </div>
+              <span class="pcard__type">Daire</span>
+            </div>
+          </article>
+          <article class="pcard reveal" data-status="devam">
+            <div class="pcard__media">
+              <img src="assets/img/ortaca32-1.jpg.jpeg" alt="32 Daire Projesi" loading="lazy">
+              <span class="badge">Devam Ediyor</span>
+            </div>
+            <div class="pcard__body">
+              <div>
+                <h3>32 Daire Projesi</h3>
+                <p class="pcard__detail">32 daire (8 adet 1+1, 24 adet 2+1) &#183; 1 d&#252;kk&#226;n &#183; 2 katl&#305; kapal&#305; otopark &#183; 7.000 m&#178; in&#351;aat</p>
+              </div>
+              <span class="pcard__type">Daire</span>
+            </div>
+          </article>
+          <article class="pcard reveal reveal-d1" data-status="devam">
+            <div class="pcard__media">
+              <img src="assets/img/gunlukbasi-1.jpg.jpeg" alt="9 Villa Projesi" loading="lazy">
+              <span class="badge">Devam Ediyor</span>
+            </div>
+            <div class="pcard__body">
+              <div>
+                <h3>9 Villa Projesi</h3>
+                <p class="pcard__detail">9 tripleks villa &#183; her villaya &#246;zel havuz ve otopark &#183; 1.900 m&#178; in&#351;aat</p>
+              </div>
+              <span class="pcard__type">Villa</span>
+            </div>
+          </article>
+          <article class="pcard reveal" data-status="devam">
+            <div class="pcard__media">
+              <img src="assets/img/yesiluzumlu-0.jpg.jpeg" alt="6 Villa Projesi" loading="lazy">
+              <span class="badge">Devam Ediyor</span>
+            </div>
+            <div class="pcard__body">
+              <div>
+                <h3>6 Villa Projesi</h3>
+                <p class="pcard__detail">6 m&#252;stakil villa &#183; her villaya &#246;zel havuz ve garaj &#183; 1.000 m&#178; in&#351;aat</p>
+              </div>
+              <span class="pcard__type">Villa</span>
+            </div>
+          </article>
+          <article class="pcard reveal reveal-d1" data-status="">
+            <div class="pcard__media">
+              <img src="assets/img/apt-1.jpg.jpeg" alt="16 Daire Projesi" loading="lazy">
+              
+            </div>
+            <div class="pcard__body">
+              <div>
+                <h3>16 Daire Projesi</h3>
+              </div>
+              <span class="pcard__type">Daire</span>
+            </div>
+          </article>
+          <article class="pcard reveal" data-status="">
+            <div class="pcard__media">
+              <img src="assets/img/apt-2.jpg.jpeg" alt="32 Daire Projesi" loading="lazy">
+              
+            </div>
+            <div class="pcard__body">
+              <div>
+                <h3>32 Daire Projesi</h3>
+              </div>
+              <span class="pcard__type">Daire</span>
+            </div>
+          </article>
+          <article class="pcard reveal reveal-d1" data-status="">
+            <div class="pcard__media">
+              <img src="assets/img/apt-3.jpg.jpeg" alt="20 Daire Projesi" loading="lazy">
+              
+            </div>
+            <div class="pcard__body">
+              <div>
+                <h3>20 Daire Projesi</h3>
+              </div>
+              <span class="pcard__type">Daire</span>
+            </div>
+          </article>
+          <article class="pcard reveal" data-status="">
+            <div class="pcard__media">
+              <img src="assets/img/apt-4.jpg.jpeg" alt="24 Daire Projesi" loading="lazy">
+              
+            </div>
+            <div class="pcard__body">
+              <div>
+                <h3>24 Daire Projesi</h3>
+              </div>
+              <span class="pcard__type">Daire</span>
+            </div>
+          </article>
+          <article class="pcard reveal reveal-d1" data-status="">
+            <div class="pcard__media">
+              <img src="assets/img/apt-5.jpg.jpeg" alt="24 Daire Projesi" loading="lazy">
+              
+            </div>
+            <div class="pcard__body">
+              <div>
+                <h3>24 Daire Projesi</h3>
+              </div>
+              <span class="pcard__type">Daire</span>
+            </div>
+          </article>
+          <article class="pcard reveal" data-status="">
+            <div class="pcard__media">
+              <img src="assets/img/apt-6.jpg.jpeg" alt="12 Daire Projesi" loading="lazy">
+              
+            </div>
+            <div class="pcard__body">
+              <div>
+                <h3>12 Daire Projesi</h3>
+              </div>
+              <span class="pcard__type">Daire</span>
+            </div>
+          </article>
+          <article class="pcard reveal reveal-d1" data-status="">
+            <div class="pcard__media">
+              <img src="assets/img/apt-7.jpg.jpeg" alt="48 Daire Projesi" loading="lazy">
+              
+            </div>
+            <div class="pcard__body">
+              <div>
+                <h3>48 Daire Projesi</h3>
+              </div>
+              <span class="pcard__type">Daire</span>
+            </div>
+          </article>
+          <article class="pcard reveal" data-status="">
+            <div class="pcard__media">
+              <img src="assets/img/apt-8.jpg.jpeg" alt="24 Daire Projesi" loading="lazy">
+              
+            </div>
+            <div class="pcard__body">
+              <div>
+                <h3>24 Daire Projesi</h3>
+              </div>
+              <span class="pcard__type">Daire</span>
+            </div>
+          </article>
+          <article class="pcard reveal reveal-d1" data-status="">
+            <div class="pcard__media">
+              <img src="assets/img/apt-9.jpg.jpeg" alt="24 Daire Projesi" loading="lazy">
+              
+            </div>
+            <div class="pcard__body">
+              <div>
+                <h3>24 Daire Projesi</h3>
+              </div>
+              <span class="pcard__type">Daire</span>
+            </div>
+          </article>
+          <article class="pcard reveal" data-status="">
+            <div class="pcard__media">
+              <img src="assets/img/apt-10.jpg.jpeg" alt="20 Daire Projesi" loading="lazy">
+              
+            </div>
+            <div class="pcard__body">
+              <div>
+                <h3>20 Daire Projesi</h3>
+              </div>
+              <span class="pcard__type">Daire</span>
+            </div>
+          </article>
+          <article class="pcard reveal reveal-d1" data-status="">
+            <div class="pcard__media">
+              <img src="assets/img/villa-sitesi.jpg.jpeg" alt="23 Villa Projesi" loading="lazy">
+              
+            </div>
+            <div class="pcard__body">
+              <div>
+                <h3>23 Villa Projesi</h3>
+              </div>
+              <span class="pcard__type">Villa</span>
+            </div>
+          </article>
+          <article class="pcard reveal" data-status="">
+            <div class="pcard__media">
+              <img src="assets/img/villa-havuzlu.jpg.jpeg" alt="Tek Villa Projesi" loading="lazy">
+              
+            </div>
+            <div class="pcard__body">
+              <div>
+                <h3>Tek Villa Projesi</h3>
+              </div>
+              <span class="pcard__type">Villa</span>
+            </div>
+          </article>
+          <article class="pcard reveal" data-status="">
+            <div class="pcard__media">
+              <img src="assets/img/villa-6.jpg.jpeg" alt="6 Villa Projesi" loading="lazy">
+              
+            </div>
+            <div class="pcard__body">
+              <div>
+                <h3>6 Villa Projesi</h3>
+              </div>
+              <span class="pcard__type">Villa</span>
+            </div>
+          </article>
+          <article class="pcard reveal reveal-d1" data-status="">
+            <div class="pcard__media">
+              <img src="assets/img/villa-tek.jpg.jpeg" alt="Tek Villa Projesi" loading="lazy">
+              
+            </div>
+            <div class="pcard__body">
+              <div>
+                <h3>Tek Villa Projesi</h3>
+              </div>
+              <span class="pcard__type">Villa</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Galeri</span>
+            <h2 class="section-title">Teslim Etti&#287;imiz &#199;al&#305;&#351;malardan</h2>
+          </div>
+          <p class="lead">300'den fazla daire ve 100'den fazla villa; toplam 75.000 m&#178; in&#351;aat alan&#305;.</p>
+        </div>
+        <div class="gallery">
+          <figure class="gallery__item reveal"><img src="assets/img/teslim-bina-1.jpg.jpeg" alt="Teslim edilen konut projesi, cephe g&#246;r&#252;n&#252;m&#252;" loading="lazy"></figure>
+          <figure class="gallery__item reveal"><img src="assets/img/teslim-bina-2.jpg.jpeg" alt="Teslim edilen konut projesi, cephe detay&#305;" loading="lazy"></figure>
+          <figure class="gallery__item reveal"><img src="assets/img/serenity-1.jpg.jpeg" alt="Havuzlu villa, bah&#231;e cephesi" loading="lazy"></figure>
+          <figure class="gallery__item reveal"><img src="assets/img/serenity-2.jpg.jpeg" alt="Havuzlu villa, uygulama sonras&#305;" loading="lazy"></figure>
+          <figure class="gallery__item reveal"><img src="assets/img/serenity-3.jpg.jpeg" alt="M&#252;stakil villa cephesi" loading="lazy"></figure>
+          <figure class="gallery__item reveal"><img src="assets/img/serenity-4.jpg.jpeg" alt="Villa s&#305;ralar&#305; ve peyzaj" loading="lazy"></figure>
+          <figure class="gallery__item reveal"><img src="assets/img/villa-teras.jpg.jpeg" alt="Villa teras ve ortak kullan&#305;m alan&#305;" loading="lazy"></figure>
+          <figure class="gallery__item reveal"><img src="assets/img/villa-ic-1.jpg.jpeg" alt="Villa i&#231; mek&#226;n uygulamas&#305;" loading="lazy"></figure>
+          <figure class="gallery__item reveal"><img src="assets/img/ic-zemin.jpg.jpeg" alt="Mermer zemin i&#351;&#231;ili&#287;i" loading="lazy"></figure>
+          <figure class="gallery__item reveal"><img src="assets/img/ic-tavan.jpg.jpeg" alt="Al&#231;&#305; tavan uygulamas&#305;" loading="lazy"></figure>
+          <figure class="gallery__item reveal"><img src="assets/img/apt-8b.jpg.jpeg" alt="Konut projesi ku&#351;bak&#305;&#351;&#305;" loading="lazy"></figure>
+          <figure class="gallery__item reveal"><img src="assets/img/apt-10b.jpg.jpeg" alt="Daire projesi, sokak cephesi" loading="lazy"></figure>
+          <figure class="gallery__item reveal"><img src="assets/img/apt-6b.jpg.jpeg" alt="Apartman cephesi" loading="lazy"></figure>
+          <figure class="gallery__item reveal"><img src="assets/img/villa-havuzlu-2.jpg.jpeg" alt="Havuzlu villa, gece g&#246;r&#252;n&#252;m&#252;" loading="lazy"></figure>
+        </div>
+      </section>
+
+      <section class="cta reveal">
+        <h2>Akl&#305;n&#305;zdaki proje i&#231;in bize ula&#351;&#305;n.</h2>
+        <a class="btn" href="./iletisim.html">&#304;leti&#351;im
+          <svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+        </a>
+      </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+      <div class="footer__grid">
+        <div>
+          <a class="logo" href="./index.html" aria-label="Markam M&#252;hendislik ana sayfa">
+            <svg viewbox="0 0 48 48" fill="none" aria-hidden="true"><path d="M7 35V12l17 16 17-16v23" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"></path><path d="M5 42c3.2-2.6 6.4-2.6 9.6 0s6.4 2.6 9.6 0 6.4-2.6 9.6 0 6.4 2.6 9.2 0" stroke="#1E90C8" stroke-width="3" stroke-linecap="round"></path></svg>
+            <span class="logo__text"><span class="logo__name">MARKAM</span><span class="logo__sub">M&#252;hendislik</span></span>
+          </a>
+          <p class="footer__about">Ege'de g&#252;venli, estetik ve do&#287;ayla uyumlu yap&#305;lar.</p>
+        </div>
+        <div>
+          <h4>Sayfalar</h4>
+          <ul>
+            <li><a href="./index.html">Ana Sayfa</a></li>
+            <li><a href="./hakkimizda.html">Hakk&#305;m&#305;zda</a></li>
+            <li><a href="./projeler.html">Projeler</a></li>
+            <li><a href="./iletisim.html">&#304;leti&#351;im</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>&#304;leti&#351;im</h4>
+          <!-- DE&#286;&#304;&#350;T&#304;R: ileti&#351;im bilgileri -->
+          <ul>
+            <li><a href="mailto:markammuhendislik@gmail.com">markammuhendislik@gmail.com</a></li>
+            <li><a href="tel:+905077624752">+90 507 762 47 52</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Sosyal Medya</h4>
+          <!-- DE&#286;&#304;&#350;T&#304;R: sosyal medya linkleri -->
+          <ul>
+            <li><a href="../www.instagram.com/markamengineering" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&#169; <span data-year>2026</span> Markam M&#252;hendislik. T&#252;m haklar&#305; sakl&#305;d&#305;r.</span>
+        <a href="./gizlilik.html">Gizlilik</a>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
